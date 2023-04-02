@@ -1,0 +1,1 @@
+I wish to be able to believe in these things I am made responsible before my children was place in a diffren't situation I wasn't gettting this infomation and I would have been forgoten about as I wished.... so help me understand this albertsoima/msan622 do i split it or am i going one by one what are the rules?
